@@ -1,0 +1,10 @@
+
+.share{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.share a{flex:1 1 140px;text-align:center;padding:10px 12px;border-radius:10px;
+color:#fff;text-decoration:none;font-weight:600}.share .wa{background:#25d366}.share .fb{background:#1877f2}.share .tg{background:#229ed9}
+.stato{display:inline-block;font-size:.78rem;font-weight:700;padding:2px 8px;border-radius:999px;background:#e6f4ea;color:#0a7a3a}
+.stato.scade{background:#fff4e0;color:#b35c00}.stato.chiuso{background:#eee;color:#666}.stato.arrivo{background:#e8f0fe;color:#1a56b0}
+.bgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}.bgrid .card{margin:0;display:flex;flex-direction:column}
+.bgrid .card p{flex:1;margin:6px 0}.bgrid h3{font-size:1.02rem;margin:6px 0 2px}.bgrid h3 a{color:#1d1d1f;text-decoration:none}
+.go{display:inline-block;background:#0a7a3a;color:#fff!important;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:700}
+.filtri a{display:inline-block;margin:3px 4px 3px 0;padding:5px 10px;border-radius:999px;background:#fff;box-shadow:0 1px 2px #0002;text-decoration:none;color:#065;font-size:.9rem}
+.cal td:first-child{white-space:nowrap;font-weight:700}.fonti li{word-break:break-word}.avv{font-size:.85rem;color:#555;background:#fffbe6;border-radius:10px;padding:10px 12px}
