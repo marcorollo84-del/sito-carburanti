@@ -57,7 +57,7 @@ footer{background:#1b2a22;color:#b9c9c0;font-size:.82rem;margin-top:30px}
 footer div{max-width:960px;margin:0 auto;padding:24px 16px}footer a{color:#e3f5ea}footer b{color:#fff}
 .hero{background:linear-gradient(135deg,#0c8a43,#065a2b);color:#fff;border-radius:20px;padding:26px 24px;margin:18px 0;position:relative;overflow:hidden}
 .hero h1{margin:0 0 8px;font-size:1.9rem;color:#fff}.hero p{margin:0;color:#dff7e8;max-width:620px;font-size:1.02rem}
-.hero .data{display:inline-block;margin-top:14px;background:#ffffff26;padding:4px 12px;border-radius:999px;font-size:.85rem;font-weight:600}
+.hero .data{display:inline-block;align-self:flex-start;margin-top:14px;background:#ffffff26;padding:4px 12px;border-radius:999px;font-size:.85rem;font-weight:600}
 .portale{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:14px;margin:16px 0}
 .sez{background:var(--carta);border-radius:18px;box-shadow:var(--ombra);border:1px solid #edf1ee;display:flex;flex-direction:column;overflow:hidden}
 .sez .top{padding:16px 18px 6px;display:flex;align-items:center;gap:10px}.sez .top .ico{font-size:1.7rem;width:46px;height:46px;border-radius:12px;background:var(--verde-chiaro);display:flex;align-items:center;justify-content:center}
@@ -74,5 +74,9 @@ footer div{max-width:960px;margin:0 auto;padding:24px 16px}footer a{color:#e3f5e
 .pie-link{display:flex;flex-wrap:wrap;gap:6px 18px;margin:10px 0}.pie-link a{color:#e3f5ea;text-decoration:none}.pie-link a:hover{text-decoration:underline}
 footer .agg{color:#8fa79a}
 .logo>span{display:block}
+.hero.foto{background-size:cover;background-position:center right;min-height:250px;display:flex;flex-direction:column;justify-content:center}
+.sez>img.cop{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block;background:var(--verde-chiaro)}
+img.ill{width:100%;height:auto;max-height:280px;aspect-ratio:3/2;object-fit:cover;border-radius:14px;display:block;margin:6px 0 12px;background:var(--verde-chiaro)}
+img.banda{width:100%;height:auto;max-height:260px;aspect-ratio:16/9;object-fit:cover;border-radius:16px;display:block;margin:14px 0;background:var(--verde-chiaro)}
 @media (max-width:600px){.hero{padding:20px 18px;border-radius:16px}.hero h1{font-size:1.45rem}}
 @media (max-width:600px){h1{font-size:1.35rem}.card{padding:14px;border-radius:14px}.logo .s{display:none}td,th{padding:8px 5px}}
