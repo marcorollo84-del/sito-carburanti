@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 Sitemap: https://risparmiocampania.it/sitemap.xml
 Sitemap: https://risparmiocampania.it/sitemap-bonus.xml
+Sitemap: https://risparmiocampania.it/sitemap-offerte.xml

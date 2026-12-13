@@ -55,4 +55,24 @@ small,.muted{color:var(--grigio)}.muted{font-size:.93rem}
 .condividi{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
 footer{background:#1b2a22;color:#b9c9c0;font-size:.82rem;margin-top:30px}
 footer div{max-width:960px;margin:0 auto;padding:24px 16px}footer a{color:#e3f5ea}footer b{color:#fff}
+.hero{background:linear-gradient(135deg,#0c8a43,#065a2b);color:#fff;border-radius:20px;padding:26px 24px;margin:18px 0;position:relative;overflow:hidden}
+.hero h1{margin:0 0 8px;font-size:1.9rem;color:#fff}.hero p{margin:0;color:#dff7e8;max-width:620px;font-size:1.02rem}
+.hero .data{display:inline-block;margin-top:14px;background:#ffffff26;padding:4px 12px;border-radius:999px;font-size:.85rem;font-weight:600}
+.portale{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:14px;margin:16px 0}
+.sez{background:var(--carta);border-radius:18px;box-shadow:var(--ombra);border:1px solid #edf1ee;display:flex;flex-direction:column;overflow:hidden}
+.sez .top{padding:16px 18px 6px;display:flex;align-items:center;gap:10px}.sez .top .ico{font-size:1.7rem;width:46px;height:46px;border-radius:12px;background:var(--verde-chiaro);display:flex;align-items:center;justify-content:center}
+.sez .top h2{margin:0;font-size:1.15rem}.sez .top h2 a{text-decoration:none}.sez .top small{display:block}
+.sez .dentro{padding:6px 18px 10px;flex:1;font-size:.93rem}.sez .dentro ul{list-style:none;margin:0;padding:0}
+.sez .dentro li{padding:7px 0;border-bottom:1px solid var(--bordo)}.sez .dentro ul.righe li{display:flex;justify-content:space-between;gap:10px}.sez .dentro .scad{border-left:0}.sez .dentro li b{margin-right:6px}.sez .dentro li:last-child{border-bottom:0}
+.sez .dentro li b{color:var(--verde);white-space:nowrap;font-variant-numeric:tabular-nums}
+.sez .vai{display:block;margin:0 18px 16px;text-align:center}
+.fiducia{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:18px 0}
+.fiducia div{background:var(--carta);border-radius:14px;padding:14px 16px;border:1px solid #edf1ee;font-size:.9rem;color:var(--grigio)}
+.fiducia b{display:block;color:var(--testo);font-size:.98rem;margin-bottom:2px}
+.briciole{font-size:.85rem;color:var(--grigio);margin:14px 0 0}.briciole a{color:var(--grigio)}
+.testo{max-width:720px}.testo h2{margin-top:22px}.testo li{margin:4px 0}
+.pie-link{display:flex;flex-wrap:wrap;gap:6px 18px;margin:10px 0}.pie-link a{color:#e3f5ea;text-decoration:none}.pie-link a:hover{text-decoration:underline}
+footer .agg{color:#8fa79a}
+.logo>span{display:block}
+@media (max-width:600px){.hero{padding:20px 18px;border-radius:16px}.hero h1{font-size:1.45rem}}
 @media (max-width:600px){h1{font-size:1.35rem}.card{padding:14px;border-radius:14px}.logo .s{display:none}td,th{padding:8px 5px}}
