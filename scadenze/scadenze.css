@@ -1,0 +1,10 @@
+
+.prossima{background:linear-gradient(135deg,#fff7e0,#fffdf5);border:2px solid var(--oro);border-radius:16px;padding:16px 18px;margin:14px 0}
+.prossima .giorni{font-size:2rem;font-weight:800;color:#7a5600;line-height:1.1}.prossima small{color:var(--grigio)}
+.cal td:first-child{white-space:nowrap;font-weight:700}.stato{white-space:nowrap}.cal tr.oggi td{background:#fff7e0}
+.calc{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:10px 0}
+.calc label{font-size:.85rem;color:var(--grigio);font-weight:600;display:block}
+.calc select{width:100%;font:inherit;padding:10px 12px;border:1px solid var(--bordo);border-radius:10px;background:#fff;margin-top:4px}
+.esito{background:var(--verde-chiaro);border-radius:12px;padding:12px 14px;margin-top:10px}.esito b.big{font-size:1.4rem;color:var(--verde)}
+.stato{display:inline-block;font-size:.75rem;font-weight:700;padding:2px 8px;border-radius:999px;background:#eee;color:#666}
+.stato.prox{background:#fff4d6;color:#7a5600}.stato.ok{background:var(--verde-chiaro);color:var(--verde2)}
