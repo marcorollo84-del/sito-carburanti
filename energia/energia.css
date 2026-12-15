@@ -1,0 +1,12 @@
+
+.sim{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:10px 0}
+.sim label{font-size:.85rem;color:var(--grigio);font-weight:600;display:block}
+.sim input,.sim select{width:100%;font:inherit;padding:10px 12px;border:1px solid var(--bordo);border-radius:10px;background:#fff;margin-top:4px}
+.scelta{display:flex;gap:6px;margin:6px 0 4px}.scelta button{flex:1;font:inherit;font-weight:700;padding:10px;border-radius:10px;border:1px solid var(--bordo);background:#fff;color:var(--verde2);cursor:pointer}
+.scelta button.on{background:var(--verde);border-color:var(--verde);color:#fff}
+.esito{background:var(--verde-chiaro);border-radius:12px;padding:12px 14px;margin-top:10px}.esito b.big{font-size:1.4rem;color:var(--verde)}
+.esito ol{margin:8px 0 0;padding-left:20px}.esito li{margin:4px 0}
+.off td small{display:block}.off td.p small{font-weight:400;color:var(--grigio)}
+.barre{width:100%;height:auto;display:block;margin:8px 0}.barre text{font-size:11px;fill:#5f6b66}
+.aff{border:2px solid var(--oro);background:#fffaf0}
+.faq h3{font-size:1rem;margin:14px 0 4px}
