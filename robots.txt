@@ -1,6 +1,7 @@
 User-agent: *
 Allow: /
 Sitemap: https://risparmiocampania.it/sitemap.xml
+Sitemap: https://risparmiocampania.it/sitemap-assicurazioni.xml
 Sitemap: https://risparmiocampania.it/sitemap-bonus.xml
 Sitemap: https://risparmiocampania.it/sitemap-corsi.xml
 Sitemap: https://risparmiocampania.it/sitemap-costo-vita.xml
