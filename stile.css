@@ -50,6 +50,14 @@ nav.menu .fr{display:none}nav.menu .gruppo.aperto>button,nav.menu .gruppo>button
 .tendina,.gruppo:hover .tendina{display:block;position:static;box-shadow:none;border:0;background:#ffffff12;min-width:0;padding:4px;margin:0 0 4px}
 .tendina a{color:#fff}.tendina a:hover,.tendina a.on{background:#ffffff1f}.tendina b{color:#fff}.tendina small{color:#cdeedd}
 }
+.cerca-top{display:flex;flex:1;max-width:300px;margin-left:auto;background:#fff;border-radius:999px;overflow:hidden}
+.cerca-top input{flex:1;min-width:0;border:0;background:none;font:inherit;font-size:.92rem;padding:8px 4px 8px 14px;color:var(--testo);outline-offset:-3px;border-radius:999px 0 0 999px}
+.cerca-top button{border:0;background:none;padding:0 13px;cursor:pointer;color:var(--verde2);display:flex;align-items:center;border-radius:0 999px 999px 0}
+.cerca-top svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round}
+.cerca-top~.tg-top{margin-left:0}
+@media (max-width:859px){.testata .riga{flex-wrap:wrap}.cerca-top{order:9;flex:0 0 100%;max-width:none}.cerca-top input{font-size:16px}.cerca-top~.tg-top{margin-left:auto}}
+.trovati{list-style:none;margin:0;padding:0}.trovati li{padding:12px 0;border-bottom:1px solid var(--bordo)}.trovati li:last-child{border:0}
+.trovati a{font-weight:700}.trovati small{display:block}
 nav.sotto{background:var(--carta);border-bottom:1px solid var(--bordo);position:sticky;top:0;z-index:5}
 nav.sotto div{max-width:960px;margin:0 auto;padding:8px 12px;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
 nav.sotto a{white-space:nowrap;text-decoration:none;color:var(--verde2);background:var(--verde-chiaro);padding:5px 12px;border-radius:999px;font-size:.88rem;font-weight:600}
