@@ -1,0 +1,23 @@
+
+.liv{border-radius:14px;padding:12px 14px;border:1px solid #0000001a}.liv b{display:block;font-size:1.25rem;line-height:1.2}
+.liv small{color:inherit;opacity:.9}
+.l0{background:#cfe8d6;color:#065a2b}.l1{background:#ffd93b;color:#4a3800}.l2{background:#f5871f;color:#2e1500}.l3{background:#c8201a;color:#fff}.lx{background:#e3e8e5;color:#48534e}
+.pill{display:inline-block;border-radius:999px;padding:2px 10px;font-weight:700;font-size:.82rem;white-space:nowrap}
+.giorni{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:14px;align-items:start}
+.giorni .card{margin:0}.giorni h2{margin-bottom:8px}
+.mappa{width:100%;max-width:460px;height:auto;display:block;margin:0 auto}
+.mappa path{stroke:#fff;stroke-width:2;stroke-linejoin:round}
+.mappa .num{font:800 17px system-ui,sans-serif;text-anchor:middle;dominant-baseline:central}
+.mappa .citta{font:700 15px system-ui,sans-serif;fill:#1c2420;paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}
+.f0{fill:#cfe8d6}.f1{fill:#ffd93b}.f2{fill:#f5871f}.f3{fill:#c8201a}.fx{fill:#d3dad6}.t3{fill:#fff}
+.legenda{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:10px}
+.rischi{list-style:none;margin:10px 0 0;padding:0}.rischi li{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--bordo)}
+.rischi li:last-child{border:0}.rischi small{display:block}
+.vecchio{background:#fff4d6;border:2px solid var(--oro);border-radius:14px;padding:12px 14px;margin:14px 0}
+.ord{border-left:4px solid var(--rosso);padding:8px 12px;margin:10px 0;background:#fffafa;border-radius:0 10px 10px 0}
+.ord.meteo{border-color:var(--mare);background:#f5fbff}.ord small{display:block}
+.cerca input{width:100%;max-width:420px;font:inherit;padding:11px 12px;border:1px solid var(--bordo);border-radius:10px;background:#fff}
+.cerca output{display:block;margin-top:10px}
+.tessere.cap{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}.tessere.cap a{padding:14px}.tessere.cap .pill{margin-top:6px;color:inherit}
+.tessere.cap span.pill.l0{color:#065a2b}.tessere.cap span.pill.l1{color:#4a3800}.tessere.cap span.pill.l2{color:#2e1500}.tessere.cap span.pill.l3{color:#fff}
+[hidden]{display:none!important}

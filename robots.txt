@@ -9,3 +9,4 @@ Sitemap: https://risparmiocampania.it/sitemap-energia.xml
 Sitemap: https://risparmiocampania.it/sitemap-offerte.xml
 Sitemap: https://risparmiocampania.it/sitemap-scadenze.xml
 Sitemap: https://risparmiocampania.it/sitemap-viaggi.xml
+Sitemap: https://risparmiocampania.it/sitemap-allerte.xml
