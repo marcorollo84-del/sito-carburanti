@@ -66,7 +66,7 @@ table{width:100%;border-collapse:collapse;font-size:.93rem}
 th{font-size:.75rem;text-transform:uppercase;letter-spacing:.04em;color:var(--grigio);font-weight:700;background:#f7f9f8}
 td,th{padding:9px 8px;border-bottom:1px solid var(--bordo);text-align:left;vertical-align:top}
 tr:last-child td{border-bottom:0}tbody tr:hover,table tr:hover td{background:#fafcfb}
-td.p{font-weight:800;white-space:nowrap;color:var(--verde);font-variant-numeric:tabular-nums}
+td.p small{display:block;font-weight:400}td.p{font-weight:800;white-space:nowrap;color:var(--verde);font-variant-numeric:tabular-nums}
 small,.muted{color:var(--grigio)}.muted{font-size:.93rem}
 .spark{width:100%;max-width:340px;height:56px;color:var(--verde);display:block;margin:6px 0 2px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:8px}
