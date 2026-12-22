@@ -20,6 +20,8 @@ a{color:var(--verde)}a:hover{color:var(--verde2)}
 nav.menu{background:#ffffff14;border-top:1px solid #ffffff1f}
 nav.menu>ul{list-style:none;max-width:960px;margin:0 auto;padding:0 10px;display:flex;gap:2px}
 nav.menu li{list-style:none}
+@media (min-width:860px){nav.menu>ul>li>a,nav.menu .gruppo>button{padding-left:8px!important;padding-right:8px!important;font-size:.9rem!important;gap:5px!important}}
+@media (min-width:860px) and (max-width:1000px){nav.menu>ul{padding:0 4px;gap:0}nav.menu>ul>li>a,nav.menu .gruppo>button{padding-left:5px!important;padding-right:5px!important;font-size:.8rem!important;gap:3px!important}}
 nav.menu>ul>li>a,nav.menu .gruppo>button{display:flex;align-items:center;gap:6px;color:#eafff1;text-decoration:none;white-space:nowrap;padding:11px 12px;font:inherit;font-weight:600;font-size:.94rem;background:none;border:0;border-bottom:3px solid transparent;cursor:pointer}
 nav.menu>ul>li>a:hover,nav.menu .gruppo>button:hover,nav.menu .gruppo.aperto>button{color:#fff;background:#ffffff14}
 nav.menu>ul>li>a.on,nav.menu .gruppo.on>button{color:#fff;border-bottom-color:var(--oro)}
