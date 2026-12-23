@@ -10,5 +10,6 @@
 #scosse td{vertical-align:middle}#scosse td small{display:block}#scosse td.n{white-space:nowrap}
 .numeri{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
 .numeri a{display:block;text-decoration:none;background:#fdecea;color:var(--testo);border-radius:12px;padding:12px 14px}.numeri b{display:block;font-size:1.3rem;color:var(--rosso)}
+img.banda{object-position:center 15%}
 @media (max-width:600px){.kpi{grid-template-columns:1fr 1fr}.numeri{grid-template-columns:1fr 1fr}}
 [hidden]{display:none!important}
