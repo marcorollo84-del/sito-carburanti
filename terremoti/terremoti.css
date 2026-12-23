@@ -1,0 +1,14 @@
+
+.mag{display:inline-block;min-width:3.1em;text-align:center;border-radius:10px;padding:4px 8px;font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}
+.m0{background:#e9eeeb;color:#37423d}.m1{background:#ffe27a;color:#4a3800}.m2{background:#f5871f;color:#2e1500}.m3{background:#c8201a;color:#fff}
+.vivo{display:flex;align-items:center;gap:8px;margin:10px 0;font-size:.93rem}.vivo i{width:10px;height:10px;border-radius:50%;background:#9aa6a0;flex:none}
+.vivo.ok i{background:#17a34a}
+.forti{list-style:none;margin:0;padding:0}.forti li{display:flex;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--bordo)}
+.forti li:last-child{border:0}.forti .mag{font-size:1.2rem;padding:8px 10px}.forti small{display:block}
+.filtri{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}.filtri button{font:inherit;font-size:.88rem;font-weight:600;border:0;border-radius:999px;padding:7px 13px;background:var(--verde-chiaro);color:var(--verde2);cursor:pointer}
+.filtri button[aria-pressed=true]{background:var(--verde);color:#fff}
+#scosse td{vertical-align:middle}#scosse td small{display:block}#scosse td.n{white-space:nowrap}
+.numeri{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.numeri a{display:block;text-decoration:none;background:#fdecea;color:var(--testo);border-radius:12px;padding:12px 14px}.numeri b{display:block;font-size:1.3rem;color:var(--rosso)}
+@media (max-width:600px){.kpi{grid-template-columns:1fr 1fr}.numeri{grid-template-columns:1fr 1fr}}
+[hidden]{display:none!important}
