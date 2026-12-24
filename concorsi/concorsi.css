@@ -1,0 +1,8 @@
+
+.cc{border-left:4px solid var(--verde)}.cc.presto{border-left-color:var(--rosso)}.cc h3{margin:0 0 2px;font-size:1.1rem}
+.cc p{margin:5px 0}.cc .ente{font-weight:600}.cc .scade{font-size:.97rem}.cc .bandotit{font-size:.92rem;color:var(--grigio);overflow-wrap:anywhere}
+.cc .azioni{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-top:10px}
+.scelte{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 6px}.scelte label{font-size:.85rem;color:var(--grigio);flex:1 1 200px}
+.scelte select{display:block;width:100%;margin-top:3px;font:inherit;padding:10px;border:1px solid var(--bordo);border-radius:10px;background:var(--carta);color:var(--testo)}
+.passi li{margin:0 0 12px}
+[hidden]{display:none!important}
