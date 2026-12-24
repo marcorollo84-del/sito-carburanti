@@ -10,5 +10,6 @@ Sitemap: https://risparmiocampania.it/sitemap-energia.xml
 Sitemap: https://risparmiocampania.it/sitemap-offerte.xml
 Sitemap: https://risparmiocampania.it/sitemap-saldi.xml
 Sitemap: https://risparmiocampania.it/sitemap-scadenze.xml
+Sitemap: https://risparmiocampania.it/sitemap-scioperi.xml
 Sitemap: https://risparmiocampania.it/sitemap-terremoti.xml
 Sitemap: https://risparmiocampania.it/sitemap-viaggi.xml
