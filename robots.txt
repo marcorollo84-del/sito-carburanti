@@ -8,6 +8,7 @@ Sitemap: https://risparmiocampania.it/sitemap-concorsi.xml
 Sitemap: https://risparmiocampania.it/sitemap-corsi.xml
 Sitemap: https://risparmiocampania.it/sitemap-costo-vita.xml
 Sitemap: https://risparmiocampania.it/sitemap-energia.xml
+Sitemap: https://risparmiocampania.it/sitemap-isee.xml
 Sitemap: https://risparmiocampania.it/sitemap-offerte.xml
 Sitemap: https://risparmiocampania.it/sitemap-saldi.xml
 Sitemap: https://risparmiocampania.it/sitemap-scadenze.xml
