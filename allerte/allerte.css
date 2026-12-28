@@ -16,6 +16,7 @@
 .vecchio{background:#fff4d6;border:2px solid var(--oro);border-radius:14px;padding:12px 14px;margin:14px 0}
 .ord{border-left:4px solid var(--rosso);padding:8px 12px;margin:10px 0;background:#fffafa;border-radius:0 10px 10px 0}
 .ord.meteo{border-color:var(--mare);background:#f5fbff}.ord small{display:block}
+.lv{background:#1565a8;color:#fff}.fv{fill:#1565a8}.tessere.cap span.pill.lv{color:#fff}.avg{display:block;margin:6px 0;font-weight:700;color:#0c4a6b}
 .cerca input{width:100%;max-width:420px;font:inherit;padding:11px 12px;border:1px solid var(--bordo);border-radius:10px;background:#fff}
 .cerca output{display:block;margin-top:10px}
 .tessere.cap{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}.tessere.cap a{padding:14px}.tessere.cap .pill{margin-top:6px;color:inherit}
